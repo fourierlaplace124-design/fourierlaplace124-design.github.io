@@ -209,7 +209,13 @@ h3 {
   line-height: 1.6;
 }
 
-.paper-status span { margin-inline: 5px; }
+.paper-status strong {
+  color: var(--purple);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.paper-status > span { margin-inline: 5px; }
 .publication + .publication {
   margin-top: 28px;
   padding-top: 26px;
